@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="majesticwolves"
+version="0.3.1"
+displayName="Majestic Wolves"
+description='''
+Rideable tameable direwolves with six coats, breeding, levels, storage and natural spawning.
+'''
+
+[[dependencies.majesticwolves]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.majesticwolves]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"

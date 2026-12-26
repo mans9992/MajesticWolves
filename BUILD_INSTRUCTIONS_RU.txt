@@ -1,0 +1,17 @@
+MAJESTIC WOLVES 0.3.2 — Forge 1.20.1
+
+ОБЛАЧНАЯ СБОРКА (БЕЗ УСТАНОВКИ GRADLE НА ПК)
+1. Создай пустой репозиторий на GitHub.
+2. Распакуй ZIP.
+3. В репозитории нажми Add file -> Upload files.
+4. Загрузи всё содержимое папки, обязательно включая .github/workflows/build.yml.
+5. Нажми Commit changes.
+6. Перейди в Actions -> Build Majestic Wolves.
+7. Дождись завершения. Внизу страницы запуска скачай Artifact:
+   MajesticWolves-Forge-1.20.1
+8. Внутри архива будет JAR из build/libs.
+
+ЛОКАЛЬНАЯ СБОРКА
+Запусти BUILD_MOD.bat. Нужен JDK 17 и интернет для скачивания Gradle и зависимостей Forge.
+
+Важно: сборка не равна тесту в Minecraft. Если Actions выдаст красную ошибку, открой её и пришли текст ошибки.
